@@ -1,0 +1,10 @@
+[project]
+name = "navidrome-csv-playlist-importer"
+version = "0.1.0"
+description = "Import CSV playlists into Navidrome with fuzzy matching"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.dependencies]
+requests = ">=2.26"
+fuzzywuzzy = ">=0.18.0"
